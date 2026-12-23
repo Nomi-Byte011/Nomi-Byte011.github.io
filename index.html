@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EduBridge | Admissions, Scholarships, Visa and Career Guidance for Germany</title>
+<meta name="claude:search" content="A one-page website for an education and career consultancy helping international students and professionals with admission to Bachelor, Master and Ausbildung programs in Germany, visa applications, jobs, CVs, motivation letters, statements of purpose, cover letters and interview coaching. Clean, calm layout with a step-by-step journey and a contact form.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#F7F6F1; --surface:#FFFFFF; --ink:#0F1D3D; --muted:#555F72; --line:#D8D6CC;
+  --accent:#1B5E2F; --accent-ink:#FFFFFF; --warm:#F2B01E; --band:#0F1D3D; --band-ink:#F7F6F1;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1528; --surface:#16203A; --ink:#EEF1F6; --muted:#A3AEC2; --line:#2B3856;
+    --accent:#5DBB7A; --accent-ink:#08150D; --warm:#F2B01E; --band:#080E1C; --band-ink:#EEF1F6; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1528; --surface:#16203A; --ink:#EEF1F6; --muted:#A3AEC2; --line:#2B3856;
+  --accent:#5DBB7A; --accent-ink:#08150D; --warm:#F2B01E; --band:#080E1C; --band-ink:#EEF1F6; color-scheme:dark;
+}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px}
+.logo{display:flex;align-items:center;gap:10px;font:800 1.2rem "Bricolage Grotesque",sans-serif;color:var(--ink);text-decoration:none}
+.logo img{width:46px;height:46px;display:block}
+.tag{font-style:italic;color:var(--muted);margin:0 0 14px}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+.ico{display:inline-flex;align-items:center;color:var(--ink)}
+header.top .wrap{flex-wrap:wrap}
+nav ul{flex-wrap:wrap;gap:6px 18px;align-items:center}
+nav a[aria-current="page"]:not(.btn){text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:var(--warm)}
+[data-page]{display:none}
+[data-page].on{display:block}
+main:focus{outline:none}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font:600 1rem "Public Sans",sans-serif;text-decoration:none;border:2px solid var(--accent);border-radius:6px;padding:11px 20px;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.line{background:transparent;color:var(--accent)}
+/* hero */
+.hero{padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:32px}}
+.hero h1{font-size:clamp(2.3rem,6vw,3.8rem);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:46ch;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.route{list-style:none;margin:0;padding:0 0 0 26px;border-left:3px solid var(--accent);display:grid;gap:22px}
+.route li{position:relative}
+.route li::before{content:"";position:absolute;left:-35px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.route li:last-child::before{background:var(--warm);border-color:var(--warm)}
+.route b{display:block;font:700 1.1rem "Bricolage Grotesque",sans-serif}
+.route span{color:var(--muted);font-size:.95rem}
+/* sections */
+section{padding:60px 0}
+section h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.01em;margin-bottom:12px}
+.intro{color:var(--muted);max-width:60ch;margin:0 0 32px}
+.band{background:var(--band);color:var(--band-ink)}
+.band .intro,.band li span{color:inherit;opacity:.78}
+.svc{display:grid;grid-template-columns:240px 1fr;gap:12px 40px;padding:26px 0;border-top:1px solid var(--line)}
+@media(max-width:760px){.svc{grid-template-columns:1fr}}
+.svc h3{font-size:1.35rem;font-weight:700}
+.svc ul{margin:0;padding-left:20px}
+.svc li{margin:4px 0}
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 36px;list-style:none;margin:0;padding:0}
+.docs li{border-top:3px solid var(--warm);padding-top:12px}
+.docs b{display:block;font:700 1.1rem "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about-head{display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:top center;border:3px solid var(--warm);flex:0 0 auto;background:var(--surface)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.facts li{border-left:4px solid var(--accent);padding-left:16px}
+.facts b{display:block;font:700 1.05rem "Bricolage Grotesque",sans-serif}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;list-style:none;margin:0;padding:0;counter-reset:s}
+.how li{counter-increment:s}
+.how li::before{content:counter(s);display:block;font:800 2.4rem "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.how b{font:700 1.15rem "Bricolage Grotesque",sans-serif}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+form{display:grid;gap:16px;max-width:560px}
+label{font-weight:600;font-size:.95rem}
+input,select,textarea{width:100%;margin-top:6px;padding:11px 12px;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:6px}
+textarea{min-height:120px;resize:vertical}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+.small{font-size:.88rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home"><img src="data:image/webp;base64,UklGRjJKAABXRUJQVlA4WAoAAAAQAAAAAwEAAwEAQUxQSDcMAAABwEZb27Kpka7nuZ8PSHA67i7VcYq4u1fc3d3de3xIk4x73N0d4qFXT9zdoKiEKBKt+37u60cVJZ+8z+haETEBaKFBUpKAec83YsSotdrHt/cc377AiJEj0EdJSUJAYYaYBL3Pt+IG+5w68arJkz/t7OzKnPdXnTM6n5l868Tz99lilVHoXZKEUgiSInqOGb/vn9334gzn4H/11sMTD99kYfQMSULVCzFFABjTfsTVL33J3l1V1Sy7e1/c3c1MVTN7//6tW07eeCEACElCZQuSAGDM5pc8PpO9mppl5+B7NjVnz++f++tdFwMAkVDBgggAWf20R2eyp2l21rlnVSfJ2c9dtPEwACKhUgURACN3+od3nWRWczasmxpJfnr9gQsDEAlVKSYAI3e6ahpJqjkb3k2d5Hd3HrQwgBSrkAgQN/rn6SSzZmezzGokv7tzp+FAkFBtQgKw3AUvk8ya2WTdjORHvx8PIMXqEgUIW9/+I+nqbMpumeSTBw0HJFaTKMCY018mqZlNPCvJj/9iGUBi9YgCLDNpGunmbPZm5Kzr1gGCVIuYgJUnzSItsyVmJfNN6wExVoeQgPE3/0qqs2W6kZyyPSCxIiRg6UlGqrO1mpO3jwdSqAAC/GbSbNKcrdcy7eaVAWl1MSKdOY1Utmgj50xaAJCWloBtXibV2bqNnH6EQELLisDKt5PqbOmu5NTNAGlNIaF25hzmzJbvRl65ACS0oAi0TyWNlTA7P9sNkJaTkC7upjqropJXLQAJLSVGtP+BNFbIbPxsN0BaiACnd1Od1VLJfxiB1DISFn2Abqyc2fjm2pDQEkLEttOoziqq/PEYILYAAS4ijRU1k9eORGp6CWMfpGdWVje+2YbU5BLW+oDKSqucvTtiaGJB0PETlRXXyHMQYtOKgrPJzMrrxquHQJpUBK6iOauw8rnRkKYkGHUflRVZ+VobUhMSjPoDlZVZ2dWG1HQSVn2Z3azQyi+2Q2oyCW1dNFbqzNyBWlNJaOuismJn1w7UmkhCWxeNlTu7dqDWNBLaumis4NmtA6lJCNq6aKzk2a0DqSkIVvqCxoqe3XZGagIRo1+jsrJnn9UGabgYx0ylssJndrVBGiwkPMBuVnrjR6MQGyvhKnaz4iunzhdDIyWcTWXlV96IFBonYVeqVz928xLUGkawxi/ZWYLd3B+pQUIY/REzi9DzT2siNkbCQ1QWYubHY2JohISLqCxG5V1IDSDYgublQOXpSHUX40KdnlmQbroepM6C4BEaizLzszEx1lfCaVQWpvEGpLoSrKnmpUHlIZA6CpJeorE4PX+7WIj1k3AxlQVqvBepbiLW7DYvESoPhtRJkNqLNBZpzt8uHmN9CM6gslCVtyLVRQzLzjEvFRp3gtSD4F4aizX7h8MlDJ5gCxoLVnk20qCFWHvDc8l4nr1EiIOVcBqVRWu8GTJIIY7t8lw2zLY2ZHASJlFZuMZnBimGxeZmLx0at4IMRsLfUllAzw5KDKt3Zy8fGg+ADJzgNhoLOPt7Q0MYqBiWNfcSorEDaaASJlFZRv404gDFsPhc9zJi5taQgUn4PZWFbHwacUBCGPWFeykx25qIA5FwKpXFrLwJMhBB3nArJ/c5iyD2T7AFMwtaeTbSQNxDLansHw1BvwOW/sm9pJi5U5D+JJxHZVEr70a/QnqdVlbusxdF6JtgfWYWtvJEpP78i2tpGf8zxj4FDP+SXlp0rgbpS8IOzCxu5cVIfRFc5Vpema/E0IeA4V308qLn1RDnJdiRmQWuvARpXgn/4FpixqmI8wrpXeYSI39cCrG3iNXUWeTGA5F6SziVWmbKGyG9RTxaapnTh6PXgDHf0MuM2SdAegg2ZWahK09H6pFwEbXc7oX0iHicVmqZM+ZHAAJGfUMvNWafAAEE6+TMYlceiQQkHEEtuX/u7ZqSM76KEELAS7Ryc85dEDFg5NfMBedshwja6V5uVB6FWsIBNBbdlajV8GfUkjM+GkRwF63kMj8UxPhS2TlnLwjM9yVzyZFcA1jeWPbKDmADeukdD+xNLb2/Bk4tPeP1wMTymwJcVXqZL9bwFK3snF+MxOTy6xw5/FN62ZG25sgZ5ccJw6f/F8D4UTP+C2C9tTNL33jkBP4XwHHt/xVw7P9fMOG/Ao5bYCa98Jybzj+9+Mh1RnT+F8CE/xJoj8/Qys75xTg8WX5dw3Fr6WW+NQwTqWVnnAycX353AvuUnvJyYEvm0jsTWImFr9wTGP0NveicExDim8wl5/xpMQgeoJVc5mcJNVxBLTnj0yHWcETZKf8ZSbAxc9mdglrEArPpBZe5CSQAbzKXm/OXxREhuJ1abpnvCQISTi055Q0QQLCR55I7CQmIWHAOvdgyN4UACJhKKzXnt2MRACT8NbXUjJMRAUCwI63UlJcg9QhYeA690DI3h/RAxFRamTm/HYvQS8Il1DJT3g9Br4INPJfaiUi9Bcw3jbnIXFdB7A0J17uWWOYbEtCHA2klprwSaV4BC8yiF1jmRpB5QXC3W3llfjQ0hD4kHMACU78SCX0MWGAOvbgyN4b0BYK73Eor88MhIfRjBxaX8hIk9DmE+T9nLiv3X1dB7BsSLqeWlfFpRPQzYk3z0jo0pP4g4llaSTlnjkLoV8J+ZaWcBEG/Qxj2ueeC8l9XCrF/SPgLajkpn0DEAMaw5Gz3YsrcBjIQENxILaXsb8WAgQlrWC4l48FIAwPBrbQyyv7OkBgGKqzDXEbGo5Aw0DE861ZC2WeODWHABFuxiJTnImHgBXfTyif7e/PFMAgRq2kuH+NBSBhMwe200sl8rxYxqDEsPzd74Rh3hgwOEq6glo3xWQgGOcRxXTmXTV4nxMGC4BBaySj/AYJBDyIv0crF83eLxDh4EGyQzYvFeCIE9Sj4O2qpGJ8PEuoixLHTcy4TN10HgvoU7EwtE+VlSKjXhGtpJWJ8JUmomxjHduZcHq7d60BQv4JdqOWhvAwJ9Zzwj7TSMD5fk1BXIQ59h7ksPP+wAiLqO2LNn82LQnkABPUuOIpaEsp/RkL9J1xPLQfjK0NTaIAgw9+mlYLnH1ZGRCNGrDLXvBCUu0PQmAkdVC+Cbl6GhEZNOIdaAsqbkELDhIRrqdXP+Mf5Y0TjBpEXqFUvs2tJRDRyjKPfpFa77HPaIGhswSpdzFXOs+6ChEYXtM30XN1ccwcSGr+GbcxzVXPlmaihGSZ0mOdq5soLUENzTOgwz1XMlRcgoVnW0KGeq5crL0BC86yhQz1XLVdegIRmWkOHMVcrz7wACc21hl2/pVWp7HYWEpptwm+7qNUpUzuQ0HwT2t6nViXj9x2ooRkLxk5ldzVSzlgNCc1ZMOJ6qlegbk5dBgnNOgIXk7nquPGGkRA07xBxwE/UamPkpYCgqSes8yHVK4xyzh6IAU0+Ydwd9FxV3Pjib5HQ/AU4U6nVxMh/mg8JrTAINv6A6hVEOfsgIKJFJoy7lrSqkZ1Pt0ECWqYAh31F8yrhSr00IaGVBsHSd5FaHYz847oIES02AYfNZM7VwJV62RCkgJYbBUvfSKpXACWfXA+IaMkJ2O0t0lqdkTNPBlJAiw6C4Wd/T1ory5n575dEiGjhAixzY2a2VpWNnLI+kNDaQwLWnUJabkWu5Bu7ARLQ8oMA208hzVpNVvLtw2qIEZUwRuDQN8hsrSQb2Xn+/ICgMkpEbc8pJM1bg1smXz/mN4AEVEkBsMMUJy03PzeSrxxWA1JAxQwSgPE3zCKzeTNzM1If2T4AKaCKSgCWPOsdkpqbVVaSXZNWAyABVTUKUNv5rlkkNXvTyepk95TDxwFRUGljArDUiVNJUs2bh2d1ku9dvBoAiai8QQTAWhe/6CRNczNwU5J878pNhwBRAqpxSACw1sXP/0LS1XIjuWkmmV+7YrMagBRRpWMCgOUOvHEaSbpp9vrzrJpJ8qt7TmoDgCQBlTumAGD+CaffN5093dSy14dnU3X2/OqJy7YcCwBJAip6FAGA4ese+Y8vz2LvpqqW3QfCPZupmrPXn96+7uRNxwKApIhqH2IS9FxkwpGXP/LxLPbd+tijjz9Pm/KPp2y2VACAmCSgCENMCb2mBVfb47i/vm7yi52dxv5/2fnW5DsnnrH3+CWGoFdJElCWUVISzHvEyDXbx6975LHz3rS9vX3cCME8Y0oSA1omAFZQOCDUPQAAELAAnQEqBAEEAT49GopDoiGhFanWdCADxKbuDAlGVhji+POT8v+XH5OfMhyb26+xPFfxg2T+OfLb5u/13+E/bL/I//////c//c+pz9P+wN+qP+a/wP7wf43uZf3/0E/1L+4/9X/P+8P/zPWf/a/9V/z/7v/wPkC/m/9V/5nYtegt+03/s9db/1/6r4V/6v/uf/b/vPgT/m/9m/5H5xfIB6AHoAdi3/WPxX/XzyT/t/5D/ul6+/jPzH9U/sn69f3L/sf6vob9b+aP8b+zH3j+8f4v/K/4D9p/vf/C/6j7a/SH5L/0/5af3T5Avw3+Qf2H+2fsn/cP2c49vbf9P/yvUF9a/ln9z/wX+O/2397/eL6SPi/9d6H/Y3/N/lR/jvsA/oH9K/xf95/uf/S/v3//+yP+Z4TP3z/iewF/Lf6Z/o/7n/lv+d/o///9s/81/yv85/ov2s9sv57/h/+H/kP9L+2f2D/yP+j/6L+9f5T/v/4z////P7yPX3+2P/s9zv9d//Sl3I4wM2pPe7VJ3kEshH6lfUpac7H9NI++NfS+lbAkCSe3NlZhvr2RzbG/rYXwGV3vKvi76cx7403+S1aGsPdsLde/PD7f4rZKT+U8G1KqYdJGnvH9iBiOYEKTjh4lL4wdAHcX6N2dI7ZM176i0V+ViOMP3UZ6m8W9cnyL6E+uous0edNMw1DWNrqv2Qa0PQyymmKqVxhH7ttdvlx/GkxkjMLG6i83mh4syf8sFwfUSvxIsGeakZZ8cf1yVl//3vqxJ75t1YFYvuve8Qwcd/Ues6oIM5ZX5nZhbknwvRDP+ivIYx39mu+r9wnao1hxGFlIxBkZN8oNoSJhMB+RsMk3Q6F0rDkdU7++6/rsiAGH9d5h2I7nZS3tK2v1UC8fkq0U4otwQwGp1dpcml10ifXPx9nH0Zjbtj9AOCOmvtQ87Oja56TAbIpbqcCM7Cv3Unx9yTcPKFO7+0O7Kxzx24qqj5ID8h/70h/0GMQT5nQHj4EVt//2jDnHCao7X/PtW3gsbY66K430NzR+US7B1KVI8OA4OgjS6rR6FYUU//x5SLz2KvBSwW7X/53X3VY579OaxtQirEqMqP0S14PGKsrJv3j8oUmXGvJhn+xdETAWSNi/6XX4uRniSRKQ98n8LAVKu81GOZdg6dp0CEUBydjLXT90s7C/pTiq87/0T9pYDAX6ranAYzvi2a0deBDX6e3fsapjeKrSyaR3I2WpNqx5RwDGuEfAK0DtgcK9sCyW2mD5CcF5RnVVFrC+Zo7YB/IymyJhAkgTOZFRKBnRf1e7vcPCZY1ALlr8lxeviX0EWQ5ZICgdeVttWeh+etRB3v4OhKhEaJiO+0wMYCl2OS5HXzIiIvlQFJDBEydzh0C4uoxnU5DoW736jF6hJW0aoeEsTDlpqHGWJmKg3lQocjMXUIHm4babuyBgqtL/l+V9V/KsnWDVtDUzD5jFo4vA0ZoR7DrQ/AOA/ECeksTfCXFfWueqeGPn5p/bT9X91VqwKoXN0eED0clBfoezWhRmT/C6cYaSQzxrvqIAuWEdU6XIt/BwnQM0wr1WsBnxJlxwVplos6jv0qgnBAFvmPvbebOQPNmi6OyimHb9L8n/z7I4uJKr7OtnesfL5s24q9bff8uqvAOORhfDpju5bsVs8db+OGyUnYtHJP4TMkmYASvsYguKVyEu6YvXTJezZ/iOsVA/K7m/ElchVeV88t+owNTfC4R08EWnsqzjcwY3wPc0tqmpnZVG/ybvenYWh/oh+ydIqKiBA6IFrdZwpeUeyLwPfjqFRuwo20EY+htgN0UdWG2c5Fn+XheFUglEVYnVHNMiVVZWR5ux8SVt9pnxuPiu4GMOF8B+MIUeERh15RunqSsmNO2twAD+8OkBp/msUD3QEUu8RWSgBZfWNDoOX8BWjpLF7W6uW9z4221nvLfTz+5nH8t8HrrQ+RCb/iRRZiZWcKOxiGpReKHusUnxqeuHOCPLVNRlSvThe3ElCUogNyDcS9Dn4hs7ERTooJdeUfG6TPTOLouvxarHEiYAvK9d9WnUG0daRfYQNmyZyz2/amd+qHIG0CL6etch7T3KXdai6o1BUolCbzumSZpCeNTW/cGy0Nr0UU/rJ0akDpFLioPu6cBIVTxN4REIqSowWFJKK49Y9khCsjb4XHNSGOQnyUNbn6aiUTsK94XMmznIDo+abWRcQhWPS83+cNVEH3Zc7kC+I8GPyL38Ri/3rXT9+pesInepqNV3r7051wvgCx9fv3ryOxxnuRKp9L2hq1EktEgV6xQVwlbzPZeO0RBgZfJWgAyLR1OtMw8DzNO1qY2lAo0xVKuJiQ8hmEb0l/fdLFzXzfKMZzFX+cvWyL3I/EmBnEUKP0iJanVOVOteT2xJ9eMJvpFdpSwvUi0QtimUdAETY8mD5k1pnOyeqX6vhw+i/F3Jw5fdNXXbb1t9h381pXuPktqB4AKegdo7odFaZ6kOu/qRsXyE7/oH2gHu1+HB6AAAT36Ltg0x5k9Ro8nFV/1Oqms7WfxBA4akZRw5FhmiLYHkSwLGK5jkMMP9yxHEn3SKj780QfAeGo9w2h3iP2rPcITggv1xS6cJCQ4h9f+kxCy9kmVHMjPDoH1qYxhyj5B8l+6GYH0WqTZBWqrxUGDefLsW1BceRLgkz4B+JBX9BGn1+uNa52kBGcIPP3rN4FTa/UfxbpMM1WdaeHYSxEYsY+Ez61IcZd8S3ueKcUFDIPyNnedjNCrEMwqxtPzLCjLDQC4pqGqY3AIGjfq4PlsduKhZa657v1DWr+xqnLQ1HryVd5vUwotb+h+zIeo0ZCSUrUC92HCNDZCHgWLnQ//jjOhda+IiEdE8VfWsg5UaFm6LmwTBFNTAAwAAVGoAWJBYKk0mRWHIV/KCJ8Lx6pAVFwjb+yVhqeVEGhEinGwpdCOeO2ml4ct1KqHOhAdqT/MVOvoJb3b6sTsPNnmBCPvaUwl6mGej98Y2HC7qiJFZfqRqAkGDiNvdASoK5QaRGhh7qdvyDWNUNi8ATr4zf2U1A9BgNNhAXy7vZRPfF40IGAR0uhW6gmdUVH1NgbkwNsozir9i76qrr6vaF0C0vMXpffaAOjnmQIcFSFJMniw6HWPV0KcOkegXlgatuPA/FIsqy7+h91H6uZMWH6t//4sG+/NVlAFB+i8PqMgl0WRJh2Tl+81lPhDVWemw7SFHhHOxVkg8U9S8aKCVqmi2kIrRYw4LyNR38eYwenj5bDUj7Nqut1Qkh8hPInOS57K0pzdO/QqyzX3r3/61/5WNFyzQ8Qj8uHXEA2AgoY2lpkuDL0HR0PqZT2GGjQZTTSY7wVmkkR/Ia/syVbEEgT1c6y+w1FOi0Nt3++euH3Y1OxTTWrvAYwSm4il+33+cqLAIwLqavQ9GL5nu8GEWfHeqH9hCxDc9EFEQkhFrh2E9h8J6cmZcQPbe0q3j51dKSJHsP0CrtN2dyxmfJJbeGfzGOqrWfTT+LZ4oAAASU2e1m/RAWpn2gjrtxyJRf0LQd3aZ+KwB5WqrZ05gTzp6VWScbYKUI/DrgBxnwZUnwhQw0VrZFzvfk31H5up8xt+fi0fx9cNJyB3uILNfT6Un0BAVfCjUCvLskZAJiDnJgPrILHZb4nnaIMP8PrcnCxo3pJ6RJ8RHqTR0CJn/PpxanyHajPKhMDJxseNeeUPnlRgfbEYCc0btqvXkzZu/Vw1U4hAm/1OprwYCPe4EDLbHpqVTCoe+PGVEw5dx3oczZRQZv5VmsbUgo55+9B6feevd6rQsE2mHtiqvFWMGpyKyPQT494gBIbm5oLpWBpGV4ilSphuGe4lIptoljEINwCKl3lgcxmBjotwvjKzwtNiDP9vqh0vY3dN4mGGXbq6vfHDkFp/YxY2ZRL7QDJ9QfjyhSq3XXPsWd51QAAC4FL52KrZyGuEPL33g3Vk+CMKCKImZ8WnCdIGfSEinLzk2nO/6g6vpD+6rDKam9iXpYg2gbinUudLEWv+nFZaeybWn+GSUyDNPZ7rgapADgimeQtWqkegIhXlmkGLFeqrGFSAAgzbwqvIp2+UoiX8WUH0MbX0wl7SIzy4iotsxDw7wMBg3w+ADGjyIJxZfvFhBw8CuPKD18pP5npFQHhXxGTSb6bb6m49GNqQtbC/xUGlLF1oIqs3IUwvP57m9HmtqkSTbKGw5g3PaBWR0zH19j4tkFkfcIxZXmkhaVUCb78qpgb4Urp48q+MdaqhjMgAAIj+oZM7McRQZBUSlVv+LaTEPX5juzPOa+AGoQa9aSHn9aZGF5jaMBuzxDNLicuGD1KIbKymBCVcWyFrnR+7ZQLEah5peApXpld24BV/8k0WhgxpTsB5twNDQw1G6ejie41QO+cvvRqdBrqUGpn+8gPw4h8S6XfbmYgV1Un2KV4orMZVah2ufAZOV/oaCd/SR9vaykqDjEEomk8qCzkRDc/bu+GSOPRZXvToMRLgd9RVum6vPRiKjdfErUf2SOpTNXtOA4NpUr73HeQTzdK5f/umlecfRKBC1c5S+wkF3qOz4T9FllatuvWdBgQ/+gWIpg/iguFoKIZbO8/o//wRBcbTOqeKeiFQ8H1v1/uAn4dnVkNzLQKaKo57JtgdxPlS9v7s6d9kuTCjor0UVBFah0fRY/OIXCv14sEkgGKXcMolLLnzmDofxVYJPq4vm1o53nWb+DMfP/Kkhzb+99gAHsrfFz6sJTBJmRt6gSPeLwYTn4AC4cS28RLoMHXNQ+yuiTjDheP6w/bWYQiFsUUvfcQk6IhSYRTvYu85xJshEzMmJXS4k+91vJk6vpOjVB0d/efk853XjwfczuK0ENb8/B6MRL5y+WjgAJlWDWJDyr7pnPpRYx7WXXviHrkRxoLaZklKueiSGrqO9n7Ej4hXeBvwL2H75pY+m5O7TGbDKokaE64KkMTq+LCBz+PVaflVLyD+IwySviBsu9IFL6nXy4iCclm048H3W2NwJY+XYQKgQJzN8s1noA/R7JIuT4CsYZAzfyTOm9fb7fmvqmr6MW/j+IQgeTgxVEpeVZcWAvfFSErvyeEwConv6k776rPH3IOtOdyRBfgyoXrYLR8YnOAaj8Sqi8RmHn4/qQBt+TOtgqqLnyTEnxh8WfYDW/noajmLHFod/Oa+yH4r3gPhvBtj9I0E20au63urJhnf5Yy4kva8wPbia5tHf+04mxbmT6/M5Wy1aiRUHrXTatvrVvpz8UFV+6ffOa6zYXL/732d+od+Yap39tHHn+trb/WWzW254gjIhb7QSxBMT6fbky6pj/01vPnzPAQnIxtGKmwhTF7NgEXaJFhz/gcL0mwqjVdDfiGk/lqr29NYs/4X+tRyiyq5FYLOoQ4QVXaf33z2IsOqSvsnJU22Ng7XmxAlYPCY/BpGRRSm/hdQBWEghJyWyEPVcV1Eif4eJIiZAc2PGZTqiEJD2K/OGeDTQF+9pMoggkeAmXS2mDd0F9eAvc0eVvwOEddeCZ2MU9b2bCQj59d75+Uj1CVFhefX37KAiAkslzXv3PuRYByIyEx4pzBfmU0UkbQ7upfGMG0B6WGHOuOSb9bmES+wSLTRY64fQI7MNUHaMkiVUOE65VN9QV/1mD1n0SW49WSqvuMX7teqj+rd71GIImCdt73wTI2CGLRMqoGTcfkEXfj6UZA2xrcNXo6eNM/eJIBqf5C5F+yJ3jrorNMiQfZ52vK2g5RYHLhptGO2DLVOXgcY69m/7kzYo25KLt7wOvgb2OcyxR/6/7L1YbqbXe/5r/OnDF4k+lT9f7+vCSSN7tl+JUPeN2n5ZVgany4Ls2h4j/2nr6WV57jL5/dfbqMhqjWNN9mOvu4XIwSgZZ8WmgH/enHCGU5RVFqEIZj4KdL2Gnsg4bljpeyi0Xm5JD7kiFaND5Vep5vWdT2zE7IZZlwWvxPN3ZuDtGiCS7YLsV2YwSDPtvktP4LjND9tNW7Blevj+bSknw2d/tnkowEWDKwnl85/6cRxfq0T5+NHouPwApzr2jPO+z9wKOd+oKuDk682NxiuKI/5A3LS0Z+tV/NTT+zQgK7kzkaoENDVERebuxKJVXjaQeQ2P3nFCsKfQOi6ygDcCS+sU5eNI0TRbdFbEwk8EJVppfUtvd5yq8oWuK6W9UCn73PjayXTcW7lAzgQeeujjuyhslQ3zt2JgZPLlk/UwrfdZabMD7U0OoHWs3XjcKuZR3VM1MVx64adQYK/t8ZmfccujcuAXOc5KiLj1hadAx/r7Kotbm6ApbsNRYMKPgOrgHZkge7qyUk2QAWS0AOOfU5vVe+GBwhbxzZ+BJPzvaq9UoWbgr4bO+3R6B3QC0vCdu0Ajyjdd/LhgJE+o5LAllt8nHk2ALNbmpyjl75L7DXw+xoMkl7nkviElFDkW1VdzLih0rA+dxZYevcgSNfpl+e1XL5RdvWFDuw+wq6Qtdi+gxPrEhfLKk7hQMxV0lmFolBSt32ATehkDLzV3A9yFLCxeJwcjIbNnFHaSFPvArxqmZq+GPaUshSEERg1SqZl6J1KwV3s8eBm2MK739U6aAvVCT1tg0d2tbptRMHTe0yonydVyy06hg+PKXeej9UZBzTo4lWeOv6/lyNNFTY32miU52D1skoIoMszezvVEoS+vf//+OCnDtVR+SPyLyo76/fjUxJBXWWJqnHELgkqpOGG//7TBuGdM3r5yL+TvEYWAvZWeeJATdN3xmVuYOIEIxHw9MwyuBZ9p3EaVOJf1HJS5t7rkOx96ltPe1IQmZ1K2vr3OzfdwtoD/OiCIrJOi26fqn1z1W9vjDCro+Q8OYddi+G4pOeh/rJPgJmHOA8zHBvCYKE0W8m3rc711NXIwEye8Mkr6o0HgXK9OQyREytdRACDJBJ3W84K3Tiub//1tm4GxV1HCAoBQk+CPGmKGFVfxA88MsNCk1bXvbvutXuu29zD7461SACJiudJOORqCr12w37YnTVQ+L5ZyBqxpPhnLWhcTikG/SvkcIHJtT4MojMMj3gyUe+kJYbXIUoFRUlrPz+TvnJszoY1IzcBWLGb8lDxqQqnAFcxaN21AVQjHG0u1nYWIAwOlbS73nRCtXRlsCI9TJiiyFYq4F06DyToKFpW6YykfkQTbXD7Dl03dd7PsOElsdTTAmvej3s1jzh9Cdyikuekh2bXssJLdiEX376AWHckwrQHo6Luz0Ve0VMj7vpiN9tkQpjzoWRBbie4E1SbxACr0zPDHW0am2qLoHgRSr5vhfBoKYZDI5BC+PELeeuQCgaw9kv4EyttJOXqsFIlIdAmn/rZOlBsg4QMVe2U25QxoDfusWRSgUrOoMv8jTYSAkfTBv50/1wXv1dIcNXLhLRdP5SsgNvO5JOwBhziK/iTA1hAkdwHZIv+NPKFKo+4tHgFOHG10DsceRRmfN6sMPrwd0N9NECz63pE5uIDLIMJoE+tfqGmC8amtejY9RRv5v8W58vtLXmhK3TciDhHnN79f4ZTdixkQZSYm8Pjh165/ZG8jU9KYIHj93T2KrTgJeuW9ILgqCFxCmuH8/DBaGPUS0LTIivWTqdnhQcwy1ZR3rbgUHUXXZBbf6VUGKaSM/acmyG2ZO+oreDFvCy5c9zCt+tB+7DD0gGIbLOejh5S6JRM7NLojmgFQL/V/+wHvt0XE5I/99Zut9NupT5XYQzkZhFi8W+c1SuQYSDP6cjCFAs9TmJ7QnigsVlO/KTp1ndbcA9Ii9P6Rqpzlw6NYLqPhs6ke5bttJ7MEy0WCYfsJf5xZ5kWGK2wjdPfrgQK2khU5YMNrSugYjqbIwRLA/9WsMa+vG0+9eYzvsQxa+nVsIcTrYCbAyJheiJx7GhVIJUUI3p9cpzS2zl7R02lvW8BU7xVLud6yC5mI4txCJ+HGZF8D3ID7kogoj40F2Zyo4VPERqzW19An4gAPabPkBf38EahUpz756gFhnwv7V+4a4spje5QejIKSaN9Z7J6fpbpYBKqCLOmHwErhIVz2K2qt++CHqo5CoRUk8/sFU1VNZLNbjRhUHlGQOt38cAR+rgwl/8brUYgPHDkMlmJAW0fKHdgcYTASTjJDpsVUQduQM7/t1BgIfuE7KqBV2xMU97CbWJfX4Dsjmw16LgBIBINc80CXTqPFEG+RrY65IiX7VyHp0Bck+pfxnGD7GDNsFn1Y39lbDt2Pc+Lw2TUL/sB+Fz//n7f3bpXnP+Ra0peYWOoKgWAGwOy6CJuB2HkzBLPK800HhBk7h72scIe/3fT7WpUtkEroEQwdiQLiYh5gXdRcUWo6BVIicbl8umwXzZhURCX+UavUPPsaopXEsZ6mebMMr7w0EpC6DkqFi9Bi0jCNE3SnQIpRqcb88bgBOPHVvkCYnUbPC3A072FwbPPVXHgfa8BOtX7r3nzJXButRz+7rJ4VFY3lavhzLX591/jNxJJ1TTrsOUEZS1s93ORvmowKFHlUM4TwT99G3y5kmrk/SducKcQRidIkrZ65ETxZcOEIfitj4O2FvldcybLi0BQWpgXvTZKI2oOVuR9E9sF+qYq8K4uHpKpIQZpm2KoJIu0rW+W1dF8ffWveoAHnHrKVcLWeIDTLA3t21YljZlGxfc3g9CFkasexS0+vHIko49ka/7Dg4+K74cPmUSQ7PLongWIFHTsbFDoC2RkbSUcoiTk6l7nk9L6zJaZJZ68GuqOyQI5+DzxBdtHcxOWToYF4KstIsAOS75UTVe548zV3HS5OfQ9c83oQETNTSp/NXvlaFFM0cjB/xfhpoe2cIVAA2iHneYocNDSoxO6q/Ppv+StctkA4f+b9poyn+ohGwo89rxpCrK3JJC2z5fHiSisYaOxYVXkdULnXo/q0uXQB+qzZWvebhXfyvYDCp16n+I8+wF91jHKDVvn+E45plh3WI4/vAxqQk68crpAv9VDpS9UBlPumSdINrRdWd2EOFulzYj62vjMTAWZo0txTNXIeeEtf68h//GVC30i8ndVeVi0gPM8CRTXMTWJN77B6Np3acP9+qjDroO0H2Ehf3/GvOclJGBN/y5zV6G6w8jgUgx9G1vF0sZ3tyAFZ5qyFnnKkT9fJcgN911SZX7b+2JPJBH7vQIXpBWoIiKjDm06X0YoP5P5MgusAgbfZUMsFLYcBtsCrM3xCVhVy4ppN8SKEBAke7qXfcmSgeM8/w/9qhek7GPrzTcrwu9yYqJgl1KGlJHLksCsroW5ntzvbuz4s5/fN81xklTwSGPh8pTNjw7V6vMYj8AxKdRSGPumkPyf6HpL9gmI+9jnrMjSvFxNChGhZvJhpHHCvwd37l8g6UGf/G1qRcTXn8FHP0Xrd0C61x/Bs+Oh+xyEyk2sBY+QA4uY4iZDMI4eW7f4SmG47GLROWaykhNHlfGJB9WeVhI9JseBteDW4bIDgLbGfnPSkMzXvEN2MNWKg5Qf++IEQZtx170njZo5sE75DFrTiMtU3Ei1pfRoiF/mpWwSfp6VuisKoaRfoFVFO3uZM37ToYPZcoFQX9/Mc4w6PSV96JnbInL66hs3CFBxZUD4Hqv8Qg3W5t15ZVuXUfWH8eOjsabH+7bt8OQqQXsrmYfiJAolQ+pU/b9Qy+JhOF6fLRoeIMvURPd48VN9tCRkM1I9+3YMGL2kGnxuLOCvi8Xz8mscWKtzxURoJiX/Xkku1PiEcY490PCn1El5eOhC+jIi5gjLXFxRbKfJ7tZQXD3kaMqoM2bp3xyI9V21gWIS/YoMclZb5ZUuWm/59vxJgENrZdqPGEn/5gfxiScCQxlOe21TJae18rpfcFAL4Sgt3+sW1FPxB6R3h788c4fgVnI830fL2hWA8MfRQVeqkoYxoAv2kxwvKF9ixajLaP0OPvffANtKNDaQLQ2L5yxarfc+9Oq1yLYJLio4sxhzfvoK69ywDCZqeRT32JKffib8Pd92deuR4HdcQvNi94f/PE4Rso+Tnr+NGMa6t9ux5dlcmEmIM6kNwavGxmIkNJcoxjeznmmYYbAQdDs/iqKlcD2BO0zaySiTMSR7nT2Z5PLhCJ8GoRnjWmRg7QBg7zjqZrp/p2AQhz4zRRjUSQNNgr0pO8lZ8Q5JPL29hxUpXcMOA9PxOwJvP6LT57XrzX4m4meb3Oewu4IZ2Nb3gl/Qv7NgCps1J+wgyHJkyTxxXDN0J34UlMmScPi7LF3dLNGHXTb30xyupoC3PsWX32i5ldaa1XTvf1S8dkRvYOn7qQKum8MxaWGg/4hZZRtwUa/z8VNpbCwuHHL9CgXvni7HAeE7IxEi/bVlRasDeQmpqP0C8UZzqKIMj7UnP5WUd9Os1jpUVxFSFsSrdTA7nrmAMfbUce6CGTPMXcvgzlCksGPf+sXQWOKW9NHZm2WZT3z44V8M4Arvb56i112UBg9gI3wTDz12+xf+tOy89xNrRGHW017OlFEJD4BP9AgufBiEDrrH7cWa2M9O6VilYVPND/uUHCnAcd9fsYWrBh28pgUAlW0Vt4l8DZ27sUvlWztDE2Jxb2xu5Ir8CSygEtoOyUGV+iDv7Dy1/0kd4HEwnMb2Sb6agus99RLihdX5Sfs+4992dFFbLtnCViDXdVF2iiu6CVb3UAT8FQEZaGGXC82nDKsbunOwDlaOi3hbODf1MH/PfI+2ZhYfRnrkt8+q3dW7ZqZtjS3Bzz0uCi8XrSYiGdLcXvOLOOYvuORa+x7OEAMrDCPrpOUL5QihsGfIhu5cCyc67jBOBGGJ22xXK63MA7ZV0b/zKm95OEPaZUKpB6aTMbXb/OEGOyO15NFPZVtgASq/7lVFY0ZaiPmLVsIConuO6dCn0nIa0m9jEEMYyFcwkl+3jG7wsB2L9lwnlmepItHzpRnhJ7mC/3hpOFQTvcL34qAGs0IJwUj/6XvVSPqyN4QtSY1NSN6S/o/ZvQF0VS5Sb3MT+NWY1krNEl22bv+4j/gD8m/MtF2aoTgvRx1APpmQ1Uiojxf1qKXq0q3WL/FSk1cw1YBz/wAoV6vDO+c0psWzUPlbXEFf9X01L40CCPSiugFVbl3sdp72ksSbanuFgLGjcLyxW8Bbfn1k4AKAVAiSGKIMDMrcxybqkBGdCoi133OtcdzzNAcbf3iM9/7HE5UwAFcV5ILcKRWvM2nncAW/V44SZcMKXDw+JWR6At74Pn9pusukffyg/bEjJkw5ZbNkJUERVsQ5RgaYdeZOU5Spg6kNhd9BIT/0euYwki99UA3AJQYbLSRHu6ubLaC46ytjNFskVZ9ir4gjI4i7lzuLq8GgMaplVMFNXJW7rg3k4QaGdjiiksaLnD0sjqiG9f6eTu+5/7letmUwnoc9ihoUuJAVHVJwBQJtY4ByQBnp7xw3ZXDY7tRNsDOfLeU7NimzBG5buSbSa+TCPvmHo/1JtR7CvpErNNtyxaKydnX89iScXr6MkVdDryg7c6rTHD6I9TU/xXEdXxqNzzRyK+eNhwhQVR23t5purGvwP7OZ6Kiee3XHfBELLmnehcSMhfbar9M6DYZg5lS/XXzV2Yo85F1XeV5mrlk2Z2wTNid1WLvCwKBNNT2aDIcefE+Xv9QdMluRsuislXCQtE9QTX6YTqBz4fCfXBR9oa8R9ErhnYi4+h8AL9shyGGESHbRA3if8vWuoMtOWLGFhq+jkRIxQ+n5mF3xQ0uafb0p4WradwnXr1YloV0vpP5mmdqkjM8fPw0WTwwEiYUS9dwezKVzDflhZj6ex3plegcQ3BhNMD/165u2I7KCcCo8F9MhGxIqQpIFW11vSBwCwtMh18N5b6xE7Cl4ZW2XN8Swto/O47f5+5pqnuELtT9dlRWo6hfL150/1X/UdOHISQ7Of7/g02OAiN22H/xVi4y1TkrZ6kXabcqv3IZ+AbXBw7anCw9Q4ezBUOWfv1xMHU0wAt+RXC1et2t6fVdQbfsx525p2CDY3Frj+I7ZvSEtJk1cHGUbHUokFw44gH7X9vL2d6tttzEz8BzajFcclUz7SNvNXHKEAFALuTS+nG9DONHr5GStBaJIxDqBoC54GVf13z90hOaSb8eQUd2pKuIsoKnuvI5WrsjTnLyfhmvsDFbVgFhsaZGF7DPzq8MPCsed87ccWa35b6bWMi/4t+v2zgV/Cmvs2yHZrEqd9rAtSPRVqFnqOHaZ6SxyhGd/XygHKyfhV2R2kSgSgpV6IhJLIAkjWC0uMamLeDqstBZ8LG0+fwQfYO9wcyhN/2pPlxF9LVN93fRFPM5HWKYCCNBVIBRjYiWdv1owevwsCEbErWtbT09zLocaLw+OycvF93TCjIJgbmrhkBU4IfV5MieGRmfBF6Pa1c7jHTFPF7HhA5uhBSMadyjUKkL6XW5HwIgxlsPJt9K8WMnnoxPxg+bP43iqCLD8c/eY2ciuGbMaE9FonK5ySoNienIRb5kmEu64QKZVOq38XeIAmqkUa+sdSKVpXrOvU1liedsuK8XQKTeLfCdklYRhOEmTHPzbMcOswPJFFp9YeF2ft3oF6HBlUKjlQNNJ5s3Go2GxLKU3bkWkSEGqSX8xqUB+bKO755In4ds/2ACmOm993yWFpGCBmkc/5deoJOn9vI7IGCM5GszXL0U9SWqBgJInyUzne/kQO1p9iz/4AjpC4DYfhxTXm5wrm9FxhYK+iyOlJyimdVQZjG0wH1lXxw02wcFpNA8BEL0xF7rPspj7FLFxs56rygsHTDhXHlBrSVtZ4NSzXKLMSY1T+VzEYePOgHMj+51BEKT6udBkdyr8vGVo+3HbbJ1a0pSIx5DD1MYliYqdaMkSRw5puUnucN+6rA6JfOD1L1LeQ0o4qmMnu0BSUzVf5C+xoERhlbLLwSaisktVg2XNf3juZ2+x7MZCermzbTlRlKY5QKXWY8BcoEo8ZRG98D6pnthWxMGgxXb+bUDDl/2zNxAOgcgFhZ3eEjm9FFuBGnC+0U+DIh6JXcW/vT1jV2FBfHCktlvd1EbE+Z3Pr+7AiXSuDYJkjF2Ubze9RvHdP8wDQa9yvro3ZN2fYysYWG/vMVT7pa+3I7pxeS0rEyrnpn98MJcp8map2b3/YPgC7H1w/jH72kAYWqC0i+bBGdcP8rvfk9TX1HC71IJjgIYSRc7pfbBBK3vk6wPY+A20FH47ga7AKjldpp72HyQ5u8gPGqdjgH2woLevYZyuc1igdZKemFxvZDt7jAsMbCAj0aqhiizJXG8Ts7HgK+n6V7gD5EBFlRdrYQh6jAz/439AtSlV3n1CNBOtODOpsn3w7pbD8jKGwXxqNCpagHaSR/WFF58xQNnUwoOlzmWr1cEEa9KZKrDWGX+q/0FJSJGq0+sm/DabHRQxFLbUHQI6QPpY21rcPevsG6omgXIqIOLcr1YtEL5NzJMnGXTYrfN5ReFKPsvzNGvT0YYaf8bnYSTCIuZM3fRI/RTMGQEHBSdh7DRQqcUEBjwrbMW/IAbxAANvN9oR+9Nx4cNY5GupatITxNShnaDVGEgpXDTA90F8wuzQLhrCm0ixp7BM+hLQVOVZTwJdHU6QTHNoXnRfqQhNC6mZPsUcaMxP1nzVMFe2M9przYEa86DOy0+qROsP1gThg6UxczBQyXdFQ0BivSu3AXW5BWqDEMUORTC4N2Fd8VKwQ6p2PVAZZhlUo4MHJS1fOKWqO1Ix5Ug/0z1HAGTXNzYI7efsC5Ayb8yBxycmgxfsS4GUGuSzavlWe4B9bn7xp1weKrPN/QGH9b634cJMVHlGZWaFLudNNQro+vwJO12TTDUoiLz5p0hATQelj1VNYeTCjVUBSEzkX8iNc6kYE4maRF8X0hFCH41ayVXf0ZDLiNZskXNnJJ6nS+ODIYGKDEa4gVGqFzRFlgkmatHGORUKuSXVE1GmAz5V2Ey4h3iM4lT86ognlL9YxjLw2zhhNMmMTg3u8NbRbSfkABtg8WlKAvYMtms5NpKZ9UkEYid37CpIzhuJnjn6sVyRLy6n77BcXnnYqqBCLzUf1aTGwVjc0ZTsBIVpHdyyb4ARb0suPZN7ADRlcU2n1DJbeWnbQIamqxuqHKYW6O8fV/YD/o6UqCbG1UAbFkH1p5qu8j5/X/rBU4kb+0yKFLEd9TtX7GR/f7cLEwKB+US8P5chNGUgbuPdHxchZ8X0uXKoN0cX3je5RuAC+HXHH+GC3pKoA45p5+6eJlfKcEePLxDnPhBKdfX1n2Okb4Pv9WqdR4ouw6yEurxS4BNEktLj6qV+RQBKjw2TOWZrqlfHPAG9s2tCAvssDIXDWRchlK4RqUbeXxS0ybTJQAThOnHwHaSLT/BQkHVe6VmrwSVJBc16/O8QZqpQIW4XnxgecnwrM+lhUI4p5Bbh/z1dIlGi9zX7xXejI7NF1aq2KBXSk1R1GDSX84L42xui2Y+HjV27RD6C3sV34UnB8/h037sx5baep+53+LkUqNsy5NIKxAGYQl6n+JEO2hFEq0+o0y49R224pB4pi2g1yI3EHo5pvg44KvmBZDebLOxlDjjoiMgWZu6u9XTEJiesWfd4mVocqbfMEOUezeavC0ypfSRmwaCMCQCnCPSHgb4ZVd9PTXKI3Uyw4pehrId2yCMieUggNCXgYGGi2WgTO0lmdcHdIpjAV2xPEfU6+Au+n1c9erOnHL9W7dlkB6Y7ZUqyf8hjwv3eJy+Ve2lDR07Tl+nl05roVHNY1wZiVpbVuhlrOfEh+bhakcioO11gViNhJV0HT1ul4khmLbeS2iQXYeCAQqEQOXqF0F9gVtQOrHLials1Dw0+2x4bm83f9YLt6pQzP83VQKKHfCbZnT7vDFWTYuXu3VvHnfEZoudphclnEtnQQ/6zDfcqaqP1TgL54NfN8lD5hIr5weavnrHpDNmwK4N6KTps+glW0AKzPWg16fxBvbmJP1t2CZhWiZEIkVke5IHs/8v7OVxjY0Wl+25e9g/sVX8Xn1oINWGwc2hdqF7qIyT1TCZcMQLSKw3V0oTdlGqT0k89vN3Ujp4PZE8SEGyJpRbHaC7Xapyqrsi6nrsJt7TLk0DeudCxHFyy0udu5N0H1U3NhcsUsVdEaNy/1JUXXZXtnz8lQcV3H7oSDcBfztmPiaCzksq+rPU/tYKp7Tx3qbQWcdxnZBBkcWW8laLCTiV2FkAGq4o6KmU+sL0W78JimpO2KbvIDf5+z5avEv+Z3FkrUfOon9j2yX29T2rCUsbipC8ks78K7dXMkXSvxJccekvUFGM4/UgJnBiI31Asj7otnvWi3FgkpE1LDORYS36A4phESE9TMdqtn4kd33mr4Nf2Zk17x2Az9KNAzo8kgpQV1Vh0k2zPDOr3tNUqKQS0bp1C8nNgJ+0ZcBOc6O+gKLHrfjDjTtoXH7UEV2N/qX9pw4Z3PM1q6MF0t3P//Z/5Cu2htm5McFKnd4z4D7NHL+HJEgrwTFVbhnFPQBd5TqHY08fwkBgRNQSRw7rFb8ztvoQjoDFdwxY1TY+aFfLZ7ZQWcDidIBaIF90rXK4to7aZFL4E4zk5zZViuKEdRPwyjSixdlVaqzicFkD8Wrx/GZnv2ac+W1MOEd+UlRqPx3bG0PLCwZOKMoBlHzS6Cd4+JMMBi1Mj/16Ew0/TZirx//pb8///400Wi7Jxjvcikgl9T+8S3NMeaiSu3uoNI4PKvUL12n86mNcWrHa1YY2LJmaBO2ZAzg1lQ4UqdLVqMPuwxJAEj4Hag7TppvfI+DscO+9wL0pTRVtB/YNSTkntD1uVe5TZ/niuCUpOETSlwn1fx1Xfw842UjHVYwll++XycdYRpWZV/8r/nNfK2r1ADU3yFUBF3TRRA4QmvM8a8wt/1EfKhiU2SkcUCxnvNdbk7vIFQOJWhQ+TILsPHYfl7KCWpl3+NTo5/LuTvqy7Yh8Il44SKuKyPSkKzlqBsOi7mPjyOHzsBeQ1wXkD9DgbkD37Rxo5aWfMox8Hdj8bWJq3eD30jwz3oQX7d73gxbqmV2TJkMIhTF7PLhPawlBU7EguX93wA21dy5sEEFvmmcwbHugdqzelaC7Lrd41M4Cd/OeqF0zVLGvoaIFBwwF/iuDoEnxH99zsJYnyzlpcRBdTldrKJMpZtWvFA/iCeFfHyeeAaCgCRFuoM0ZBiorSb7X3v4M2r2QzaTz1ewtYzuqIfh8yVej+hbMI7AO8AMs/5eHZRt/6/YcUv03cWa08btgxZmLKmzatO1QIITQsaPwiDpqgfqB9bUkb79yXPvEnmKKw70P3f8b00YpmV/k6UjIAMLc+JypxY9RfRJT+cfoQ5v+2qIXDeGVjEKHO94lVBUTd0JMLO5kqyiVE0Q0xM3o8c3rvHWR19MB0399jTFyC/WP2V/AulwFs3Zf/FrbxBwxCXXP1ZIdubzRE2ssmdLDz27CFLwjJ48hXY7/w0gHjIvNH9dVVqTVuMkK1HCckPCexgu68EueBf1TgLErMCzN2MLccCAe1H1iOrkJD6UDa/r2zdzkqs77V2FcryNve0o4JqRSRQqa8p9vrT+KxMtX40qMlj7cgI0YD742w6UqU4b3l2I3YriJnjuJJE7EAExnamW/AnDUfvejQMsRXEH6j/zlumc+0kZH9emIzk/0MGymVEnXzhcY9tqD8UsnzfH2KXaPm6aPQSyv6ZzV3IRBEeWJ70uORynianKfPuLyOMBLC9rpMG2WTx+99/JkU6BGGEzl4DJfSy/nzst0okBinhbrOQCoXxWpDvwqft7DNZ+eDuM0oMO0Mj98/bquqfGFbMHZruccfMSMqFCeK5da4yZWTlg1/35Jl72WabSceOUyxk7w4BIBZawOoYZ3HgV0fN9t2XE1oH1gXAall8zxs87ci5MmurZeQOcA/Q71EJQy/45Uo/5gXqtQ/2cf4SC0ciRQc21mY5rAz20OsqAbsoNxdI71swHbDqpJDTclynh1eMYy6Oqg5ayktjrIscoLDwBVjjPaOsSx2TVPWdfhVFiZPn4fzgWPRg/Mc581Eag2/q6kpgh+ol+dJH8ARraEL5h45Icw7H/ZH6qLhCvD+rvxfDS5pHNh/v0C6PloUFnCqL76RSrxLtYbEXMpNVULdu9Chhu3bPY0+wzvYIimwYIMTLpjXuRTOhdzv5QA/yONlzUllEolYxtC4SKdmRAZZrHRL0FUGBo7hUobgLimh4w5nGcZ5LIdtkMjV3+FOfHmK6b/D27G3cJLvfS4L/GftsJ5l/FBodB036K1tkAbRSBXeEY3SG0mbqKsUPl8Wlaer5PtPWWaKGKajWeIf8A0+aRm/zbUnRwRYA37lfEx4JJ0BDQNSbHHna3BGepCk8VE/neYkXNYend7j+1bwAUOWq82P8c+xtXwUNHWf/4XqMfjSpgFcZKMHdDU4P4CN1/iwwP/VmUjHphK9lLJkP2bkuHpc4gLc63NM1/ufCZNdE1czOLPBadQ/IvfdKIMoetYB0OG7TGx+g6ZFqKlqQ4FLgqo5UQKyPrF2PelJNm2l2XPPsON5ybPNcjI7ZIilKj5mCIicEzwruRKv+CT8Z/LvHbpOV+BqTGHiesvakfd8NP9qVKb9mGxIWNyN8uYaP4VLzkXh/Qp6lZ1Xh8xu2B2uI2FuNTKL16SP7rAqea3kKPe934tZ0Bzu6VM9sVgPM8cAUID7PBXRHgR71m4YjK59Dx5WtKW/W9H6Ec0Misq5N1uknqNA2Er0BBqQNmNnEP7fQYrdLUdJqA0QZ2LQkzIwdSowUB0dqk76ChWuGum2+d/sTSTeEyrlAgyq3N8fkAsahiRL9mdcrzailJkA8ZMfG4ZHc1xjiRwMeOXsMgFMulM/2sVvZHmRYJjD22ruOT80VUZo1ZEJad45RublhaculpRU0CJwBLgrbDfdSOQxH06MFwJGCXTAXMYf1sVG1SYIQ3QFOBCfwkYnn8j9GW7194Tfnp9H5NIz+yl6E0yuOfUSrL9+c4utbPZsi7YX9CiqnQ/tLCYfXX7ngvUbK8peyBss8ySr/WsJIcasuXoXOPbR+YYB5sb/k/hlbS0dicDQj59kaba/u5985s7kW7TN4OwwcYwd9NX3CCRMCz0BZ2Bi/zJKYkheeqX1rrHHb56HIgVcNJokeDHZastrN9bWpEGvooLoU84teoGsge9sqz4loCxNFFXKpGn1nvJh2foSJ7F05JSEoLwurt7+XH9tE04eXAQhLI4fy7XlO5PimY4/8D+iuusbeURU2vz3QO8+I0nxumMeaFMmzLGYD/AFUgquozyt7J7iEasAXSA1kgN++fkmgiTTkb3yXpkYeYuH6ef616B+hV+OOBTcfEr2dRWDiZPh3SAAuq7GTzuhhitoa3VcbP4xj7LDXxkJsk+8wNQ8m+3AwirgJ4ZmHzY9UZfGbPjAqavL5T/I3hC+xnvVswsnrirm9MbiM/oi3JqP+XB1jr5lRiaMBkWRT3At20AngTCSSue4GYt8dsT4yZM+UwKC6usyWv9vZ/1mQ6zJ3Q0g2gkl+KzUdQfQzu0Dw/NJpMpZPl9O28XF8Ui4Xvvxy0GFXOx59XhFzNAAAuRFTp5CERf7Wnjr5hUQBBFGIh5TYEcI9XsT9QtT8fkv8X8woNuBVuZclP5TAKewGJxXsepwl6tXtWLyUfxYZrwYiDvrfbIUj9n4J8Gt/aOzDF5ImdYLOEj9G/C0Kla3us3BZPjANudcfkcW4LiqbuLjaERBzWfVXjUD5EpkVjodQWd2YUJwvzwURDalSa3k5QrWGtg9MZV/QkI1RuvQI4xBzZ8BpLvw0dSrKAwXjvCJkLuFCEYByY1Kd0sdkj3gWMGsHUsWXxifPhs34OhGmc1btajAuH9UvIN6tgWgRruNKzHQtIoN+1vrw60jpqijTVdcWhi1vt3atIL7cN8sfApetegOlPo3nvrbswW/J8U4OJRcFptH9TeW3WsCFKST4PprN6vm7fQU4ewOaSfgxHV9HWcmTKy4oHSzYuLGcS3ARu5Z2TivyfTA7uE4qkxG/eiGa7E3h/0CEpdSfL5VM0HBAlmqRPczC/I7M96pSyEGRBU5rqoYF09o69lefuVIT0/b0SoxpD9YCxcxtgoTvgokBtGEYgHMBQY2ux5UMpZfk/rg+QRlfflFQajNJs9UfFI4KAoHzipA2sB1u9xtmgsLVcM15Y0DnuL9ijI2oGlGZI8o9ondBk6ilY6rH9I+YwefyRgrXjuyINAq1e5E3ZxDXQfvdd6zXsruqrHEAdvfFrTnAmFFZq/EybxZj8ZUma3kTyS0RGrlyhhIrqu9cvGBC5gRBfapcMTTDFKF3ajWAs/aG8sjUqKPJM7qMl7tNfeQBioRlpLp5LGslzigv+lVJU61ZylFj0vL5TLDY4UtRXMaTfLOmoBp+uxtfCMDhy1DUhA08V2U05btwPemHZWHdxaGLDqPWyprta7s1L7rEo94Y7/TIrE2YDKW1oRO5Eq0mngTrSQ8fomihMSNRtb6M0uMi/NubUlZe2eEowxC40c51Wz/qd3qVcv8pwUv5uxiw8Wn4N9aWE6rlEXqoLRBvTYjiN9fPBBwAT2pEXEqFpVP8PVH7RcuU4R6tREf1YHWKMU0SK4DLnjgj+VUKfN6jnqmVtqYCrxoA7ooQ/G/+hS/izqxVYqt21xLeSebqss3MEsWUN94kl25DAUG7WnLg/3/DtXXgeNB2c/auMqaoiwu+b7HRMxCpf7zzQnD2LNEKFVTq59dRNR21N4nyjBtn+CwyVryLkgvFAAqweNMxm3kFS8oWOWgn3f9NyZnFpNMsMYkh0h8RNk1WjzdltYVUJWCR7MZVoNYtU03HZAu6E21GZBn6A8cmyolUfqjz2GamFHRzVuvgIRCWEbExawbwgl+oEiBvfo3EiOPDclMqn5tqOtrQ7eh9ApXJG6ruINGQh4X5+ftTwE0d3aQm96rYUw0Cjo1s3RolKGneJoHjY3XHLShhjsp0aKrk7p4iCiV00t9ICedTu6yXzZMWFqpT/HwwQGKTp4tQbGbHWTxpeKNAjXvmWjQvc2k/zUNAbLflKIF2qJreBR6eviqrYthf+rkWRXh7buzlPEplAUw2ZPwmbRvLPvuTzq3+AoKYTxkl34osAK7nASKamSHA/pzwrOQmp68qVQirP7IZyIpZUU54imKflaqT80rp/mSw8BNBp/mWnl3wBv9oM1kBDIBQbaSaiMs8cg+J2Inc4N9D4A0/fi8PKmGLVzxpLTIAZ+EA3KOvXUYzWhtVm+CVpGDVl+rqqAHP+PmAJtgbMqy7jM/y8eKTN5wfC6e37cN+loO8TKsxV2aSjFIzPCxrpap6PtzSV3VOb9hlHccoGlPP15UWI0XJTdhj1eP60+xbUh4x5XjpCHfMcBLfAsckVs9QE6s4jtwDX8dWCOBnOuYmggbTFtAkeFVnGoA+GPs5MVmgus8cLOQ1W3ndm7GVkkSMMsTWN+jgQdBxtrEA1VKY5xRa+s2QLUPiE6Q1aBDnGB+wQurKt3OhMVg8N/066xrtANp17JbJY4NS8bVu/0il6uha3YJ9SkdUM8jbFxj7iKgwVA18OPD4Xja+2qQhbzgCWkKW+ly+/QI7GV8Ze2vnjCMPyGV/SSHZXWheNH09dWuNos3B828UmiwbM+zuh0MC2dFAWfsJixYsJBrsXAtoADTtzoD9wYYs1u4deTSm2gkUFAokJ+tGbMMTDuQWzmJOg4zDkBVF5QDkpBwv7Pt+sDY6B7z40u9lqaExtv2Sq5GmrzgKxb+hNld6G0dK53ouL8jLJiCgFvKXGUF/zP8DrXoNOxRIjk7uUgwObUFevPuKQXIIYtA+GvOx5nwgIdUMmP+B5ceegAFZne0exe0RaW2ki+XYJibPqdyv2DT37o7xqkXspKhut8SFwmwH52Php5vJPcCuRigkwDzuRKQddiQKiB5eVqEi2JBS+eK7UQaWh9a/PKewi3nQPfBKQCbmAOIxSgCRiYWcPO3RjFnbgQEdck7d+6xEW9AfdrrWFfc7vCzj33Nwiv5KC3KMVauOSKLJUAL4/kvV7B/vEWCcs4jRSATvJCLT8+dKapeyQUAuHK4iDCqDWtob3rInsfvkb///FHHgb0YQaU1H/91LgAAQ8///8cGC3saZP69X0DAwCyCJzk7e+Yh+ln7sW5OpD42NcDZ6efEliiCtnlatv/dpT6miBxKLCIN2TqMQmmDt/9E1///jTQAAAAAA" alt="" width="46" height="46">EduBridge</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#documents">Documents</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a class="ico" href="https://www.instagram.com/eu.studyorbit" target="_blank" rel="noopener" aria-label="Instagram: @eu.studyorbit"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></svg></a></li>
+    <li><a class="btn" href="#contact">Book a call</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="top" tabindex="-1">
+<div class="hero" data-page="home"><div class="wrap">
+  <div>
+    <p class="tag">Connecting dreams to opportunities</p>
+    <h1>Your way to study and work in Germany, planned step by step.</h1>
+    <p class="lead">Personal guidance for students and professionals: admissions, scholarships, visa and complete support, from choosing your Bachelor, Master or Ausbildung to your first day in Germany.</p>
+    <div class="cta"><a class="btn" href="#contact">Book a free first call</a><a class="btn line" href="#services">See what I help with</a></div>
+  </div>
+  <ol class="route" aria-label="Your journey">
+    <li><b>Choose your programme</b><span>Match your grades and goals to real options.</span></li>
+    <li><b>Prepare your documents</b><span>CV, motivation letter, statement of purpose.</span></li>
+    <li><b>Apply and interview</b><span>Submit on time and practise the conversation.</span></li>
+    <li><b>Visa and move</b><span>Know every paper before the appointment.</span></li>
+    <li><b>Start work or study</b><span>Find jobs, internships and your first steps.</span></li>
+  </ol>
+</div></div>
+
+<section data-page="services"><div class="wrap">
+  <h2>What I help with</h2>
+  <p class="intro">One person from first idea to arrival, so you don’t have to piece the advice together yourself.</p>
+  <div class="svc">
+    <h3>Admission</h3>
+    <ul>
+      <li>Bachelor and Master: finding several programmes that fit your degree, grades and IELTS score</li>
+      <li>Ausbildung: choosing a trade, finding employers and applying</li>
+      <li>Checking entry requirements, deadlines and uni-assist or direct applications</li>
+    </ul>
+    <p class="small" style="grid-column:2"><a href="#documents">Prepare CV, motivation letter &amp; SOP →</a></p>
+  </div>
+  <div class="svc">
+    <h3>Scholarships</h3>
+    <ul>
+      <li>Finding funding that fits your level and subject, such as DAAD and other programmes</li>
+      <li>Checking eligibility and deadlines before you spend time applying</li>
+      <li>Writing strong scholarship applications and motivation letters</li>
+    </ul>
+  </div>
+  <div class="svc">
+    <h3>Visa and arrival</h3>
+    <ul>
+      <li>Approval first, then visa: admission or a job offer from the institute or company, then your visa application</li>
+      <li>Document checklist, blocked account amount and a review before your appointment</li>
+      <li>Arrival help: accommodation, insurance, registration and first steps in the city</li>
+    </ul>
+  </div>
+  <div class="svc">
+    <h3>Work and careers</h3>
+    <ul>
+      <li>Job search strategy for engineering, embedded systems, IT and the automotive industry</li>
+      <li>Working-student jobs, Hiwi jobs and odd jobs alongside your studies</li>
+      <li>Applications and interview preparation for German employers</li>
+    </ul>
+    <p class="small" style="grid-column:2"><a href="#documents">See German CV, cover letter &amp; mock interviews →</a></p>
+  </div>
+</div></section>
+
+<section data-page="documents" class="band"><div class="wrap">
+  <h2>Documents that tell your story</h2>
+  <p class="intro">Admission offices and employers read many applications. Yours should be clear, honest and easy to say yes to.</p>
+  <ul class="docs">
+    <li><b>CV</b><span>Clean, German-standard layout that highlights what matters.</span></li>
+    <li><b>Motivation letter</b><span>Why this programme, why you, in your own voice.</span></li>
+    <li><b>Statement of purpose</b><span>A focused story of your background and goals.</span></li>
+    <li><b>Cover letter</b><span>Written for the specific job and company.</span></li>
+    <li><b>Interview sessions</b><span>Mock interviews with feedback, for admission and jobs.</span></li>
+  </ul>
+  <p style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="#contact" style="background:var(--warm);border-color:var(--warm);color:#14202B">Book document review</a>
+    <a class="btn line" href="#services" style="color:inherit;border-color:currentColor">Back to services</a>
+  </p>
+</div></section>
+
+<section data-page="about"><div class="wrap about">
+  <div>
+    <div class="about-head">
+      <img class="avatar" src="image_b2bee4.jpg" alt="Portrait of the EduBridge founder" width="88" height="88">
+      <div>
+        <h2>Why work with me</h2>
+        <p class="small" style="margin:4px 0 0">Founder &amp; Admissions Mentor · EduBridge</p>
+      </div>
+    </div>
+    <p>I’m a Master graduate with very good grades. I went through the same process you are facing, and I know the questions, the paperwork and the mistakes that cost people time.</p>
+    <p>I have already helped students improve their CVs, motivation letters, statements of purpose and cover letters, and prepared them for interviews. Now I’m offering that help as a full consultancy.</p>
+    <p style="margin-top:20px;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="#contact">Book a free first call</a>
+      <a class="btn line" href="#services">Explore services</a>
+    </p>
+  </div>
+  <ul class="facts">
+    <li><b>Master’s degree, very good grade</b>Academic path I can explain from experience.</li>
+    <li><b>2 years as a working student at a German embedded engineering company</b>Hands-on experience with multiple controllers and operating systems, and practical knowledge of German recruitment practices.</li>
+    <li><b>4 years in the automotive industry as an Electrical Manager</b>Insight into engineering careers and German industry.</li>
+    <li><b>Document and interview coaching</b>Hands-on support for students and professionals.</li>
+  </ul>
+</div></section>
+
+<section class="band" data-page="home"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="intro">Simple, with no surprises.</p>
+  <ol class="how">
+    <li><b>Free first call</b><br><span>Tell me your background and goals. I tell you honestly what is realistic.</span></li>
+    <li><b>Your plan</b><br><span>I find several courses that match your education, IELTS score and goals, with deadlines and the first supporting documents you need.</span></li>
+    <li><b>Apply</b><br><span>We write and review your CV, motivation letter and statement of purpose, submit on time and practise the interview.</span></li>
+    <li><b>Approval and visa</b><br><span>First the approval from the institute or company, then your visa application and the blocked account amount.</span></li>
+    <li><b>Arrival</b><br><span>Help with accommodation, odd jobs and Hiwi jobs when you arrive.</span></li>
+  </ol>
+</div></section>
+
+
+<section data-page="home"><div class="wrap">
+  <h2>What I help with</h2>
+  <p class="intro">Admissions, scholarships, visa checklists, and career prep—start with an overview or open the full guide.</p>
+  <ul class="docs">
+    <li><b>Admissions</b><span>Bachelor, Master, and Ausbildung options matched to your profile.</span></li>
+    <li><b>Scholarships</b><span>Funding checks and application strategy for DAAD and other programmes.</span></li>
+    <li><b>Visa &amp; arrival</b><span>Document checklists, blocked account guidance, and first steps in Germany.</span></li>
+    <li><b>Work &amp; careers</b><span>CVs, interviews, and job search prep for German employers.</span></li>
+  </ul>
+  <p style="margin-top:24px"><a class="btn line" href="#services">Open full services view</a></p>
+</div></section>
+
+<section data-page="faq"><div class="wrap">
+  <h2>Questions people ask</h2>
+  <p class="intro">&nbsp;</p>
+  <details><summary>Can you guarantee admission or a visa?</summary><p>No. Universities, employers and embassies decide, and no honest consultant can promise the result. I help you prepare the strongest and most accurate application possible.</p></details>
+  <details><summary>Do you give legal advice?</summary><p>I give practical guidance based on experience and official sources. For complex legal cases, you should also ask a licensed immigration lawyer or the authority directly.</p></details>
+  <details><summary>I am not sure which path is right for me. Can you help?</summary><p>Yes, that is the most common starting point. We compare Bachelor, Master, Ausbildung and work options against your grades, language level and goals.</p></details>
+  <details><summary>Which languages do you work in?</summary><p>English for now. Add your other languages here.</p></details>
+</div></section>
+
+<section data-page="contact" class="band"><div class="wrap contact">
+  <div>
+    <h2>Book your free first call</h2>
+    <p class="intro">Tell me a little about you and I’ll reply with the best next step.</p>
+    <p>Email: <a id="mail" href="mailto:eu.studyorbit@outlook.com" style="color:inherit">eu.studyorbit@outlook.com</a></p>
+    <p><a href="https://www.instagram.com/eu.studyorbit" target="_blank" rel="noopener" aria-label="Instagram: @eu.studyorbit" style="display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:600"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></svg>@eu.studyorbit</a></p>
+  </div>
+  <form id="f">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+    <label>I need help with
+      <select name="topic">
+        <option>Bachelor admission</option><option>Master admission</option><option>Ausbildung</option>
+        <option>Visa</option><option>Finding a job</option><option>CV or application documents</option><option>Interview practice</option>
+      </select>
+    </label>
+    <label>Tell me about your situation<textarea name="msg" required></textarea></label>
+    <button class="btn" type="submit" style="background:var(--warm);border-color:var(--warm);color:#14202B">Send message</button>
+    <p class="small" id="status" role="status" style="color:inherit"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap small">
+  <p>© <span id="y"></span> EduBridge. Guidance only. No guarantee of admission, visa or employment, and not legal advice.</p>
+  <p><a href="https://www.instagram.com/eu.studyorbit" target="_blank" rel="noopener" aria-label="Instagram: @eu.studyorbit" style="display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font-weight:600"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></svg>@eu.studyorbit</a></p>
+</div></footer>
+
+<script>
+const EMAIL = "eu.studyorbit@outlook.com";
+document.getElementById("y").textContent = new Date().getFullYear();
+const m = document.getElementById("mail"); m.href = "mailto:" + EMAIL; m.textContent = EMAIL;
+document.getElementById("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const body = "Name: " + d.get("name") + "\nEmail: " + d.get("email") + "\nTopic: " + d.get("topic") + "\n\n" + d.get("msg");
+  location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Consultation request: " + d.get("topic")) + "&body=" + encodeURIComponent(body);
+  document.getElementById("status").textContent = "Your email app should open with the message ready to send.";
+});
+const PAGES=["home","services","documents","about","faq","contact"];
+const TITLES={home:"Admissions, Scholarships, Visa and Career Guidance for Germany",services:"Services",documents:"Documents and Interview Coaching",about:"About",faq:"FAQ",contact:"Contact"};
+let first=true;
+function route(){
+  let h=location.hash.slice(1); if(!PAGES.includes(h)) h="home";
+  document.querySelectorAll("[data-page]").forEach(e=>e.classList.toggle("on",e.dataset.page===h));
+  document.querySelectorAll("nav a[href^='#']").forEach(a=>{ if(a.getAttribute("href")==="#"+h) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  document.title="EduBridge | "+TITLES[h];
+  window.scrollTo(0,0);
+  if(!first) document.getElementById("top").focus({preventScroll:true});
+  first=false;
+}
+window.addEventListener("hashchange",route); route();
+</script>
+</body>
+</html>
