@@ -99,6 +99,23 @@ textarea{min-height:120px;resize:vertical}
 .small{font-size:.88rem;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:30px 0 40px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* info cards for Study and career in Germany */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.info-card{position:relative;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:12px;border:1px solid rgba(247,246,241,.18);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.info-card::before{content:"";position:absolute;top:0;left:18px;right:18px;height:3px;border-radius:0 0 4px 4px;background:var(--warm)}
+.flip-ico{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:rgba(242,176,30,.16);color:var(--warm);border:1px solid rgba(242,176,30,.38);flex:0 0 auto}
+.info-title{display:block;font:700 1.15rem/1.2 "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.info-sub{font-size:.88rem;color:var(--warm);font-weight:600;margin:0 0 4px}
+.info-desc{margin:0;font-size:.93rem;line-height:1.5;opacity:.85}
+.field-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin:0 0 28px;padding:0;list-style:none}
+.field-card{position:relative;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:14px;border:1px solid rgba(247,246,241,.18);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.field-card::before{content:"";position:absolute;top:0;left:18px;right:18px;height:3px;border-radius:0 0 4px 4px;background:var(--warm)}
+.field-head{display:flex;align-items:center;gap:12px}
+.field-title{font:700 1.15rem/1.2 "Bricolage Grotesque",sans-serif;color:var(--band-ink)}
+.field-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.94rem;opacity:.88}
+.field-list li{position:relative;padding-left:16px}
+.field-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--warm)}
 </style>
 </head>
 <body>
@@ -110,8 +127,6 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px}
     <li><a href="#documents">Documents</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#faq">FAQ</a></li>
-    <li><a class="ico" href="https://www.instagram.com/eu.studyorbit" target="_blank" rel="noopener" aria-label="Instagram: @eu.studyorbit"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".9" fill="currentColor" stroke="none"/></svg></a></li>
-    <li><a class="btn" href="#contact">Book a call</a></li>
   </ul></nav>
 </div></header>
 
@@ -205,10 +220,135 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px}
   </div>
   <ul class="facts">
     <li><b>Master’s degree, very good grade</b>Academic path I can explain from experience.</li>
-    <li><b>2 years as a working student at a German embedded engineering company</b>Hands-on experience with multiple controllers and operating systems, and practical knowledge of German recruitment practices.</li>
-    <li><b>4 years in the automotive industry as an Electrical Manager</b>Insight into engineering careers and German industry.</li>
+    <li><b>2 years as an embedded system developer (working student) at a German company</b>Hands-on experience with multiple controllers and operating systems during my studies which helped in gain experience and financial support.</li>
+    <li><b>4 years in the automotive industry as an Electrical HW engineer</b>Practical knowledge of German recruitment practices and insight into engineering careers and German industry.</li>
     <li><b>Document and interview coaching</b>Hands-on support for students and professionals.</li>
   </ul>
+</div></section>
+
+<section class="band" data-page="home"><div class="wrap">
+  <h2>Study and career in Germany</h2>
+  <p class="intro">Germany is one of the most attractive destinations for international students because of its affordable public universities, internationally recognised degrees and opportunities to work after graduation.</p>
+  <ul class="info-grid">
+    <li class="info-card">
+      <span class="flip-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span>
+      <div>
+        <span class="info-title">420+ universities &amp; 22,000+ courses</span>
+        <p class="info-sub">Public &amp; English-taught tracks</p>
+        <p class="info-desc">Over 420 state-recognised institutions offering 22,400+ programmes—including 2,500+ taught mainly in English, largely at Master’s level.</p>
+      </div>
+    </li>
+    <li class="info-card">
+      <span class="flip-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7.5a6.5 6.5 0 1 0 0 9"/><path d="M6 10.5h7"/><path d="M6 13.5h6"/></svg></span>
+      <div>
+        <span class="info-title">€0 tuition at most public unis</span>
+        <p class="info-sub">Low semester contribution</p>
+        <p class="info-desc">Most German states charge no tuition fees at public universities—only a semester fee (~€100–€450) that often includes local transit.</p>
+      </div>
+    </li>
+    <li class="info-card">
+      <span class="flip-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l7-4 7 4v12"/><path d="M9 13h2"/><path d="M13 13h2"/><path d="M9 17h2"/><path d="M13 17h2"/></svg></span>
+      <div>
+        <span class="info-title">Global industry leaders</span>
+        <p class="info-sub">Auto, tech, biotech &amp; chemicals</p>
+        <p class="info-desc">Home to Siemens, Bosch, BMW, Mercedes-Benz, Volkswagen, SAP, Merck, and major biotech &amp; chemical hubs for working students and graduates.</p>
+      </div>
+    </li>
+    <li class="info-card">
+      <span class="flip-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8"/><path d="M3.6 15h16.8"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span>
+      <div>
+        <span class="info-title">International work &amp; visa path</span>
+        <p class="info-sub">Study jobs &amp; post-grad options</p>
+        <p class="info-desc">Work up to 140 full days (or 280 half days) per year in international teams, then pursue an 18-month jobseeker permit or EU Blue Card.</p>
+      </div>
+    </li>
+  </ul>
+  <div style="margin-top:44px">
+    <h3 style="font-size:1.75rem;margin-bottom:8px">Best fields of study in Germany</h3>
+    <p class="intro" style="margin-bottom:24px">Germany offers a wide range of study fields for international students. For someone coming with Bachelor degree or with high school leaving certificate with German B1 for ausbildung</p>
+    <ul class="field-grid">
+      <li class="field-card">
+        <div class="field-head">
+          <span class="flip-ico" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M2 20h20"/><path d="M12 16v4"/></svg></span>
+          <span class="field-title">1. Computer Science &amp; IT</span>
+        </div>
+        <ul class="field-list">
+          <li>Computer Science</li>
+          <li>Software Engineering</li>
+          <li>Artificial Intelligence</li>
+          <li>Cybersecurity</li>
+          <li>Data Science</li>
+        </ul>
+      </li>
+      <li class="field-card">
+        <div class="field-head">
+          <span class="flip-ico" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.42 1.09H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+          <span class="field-title">2. Engineering</span>
+        </div>
+        <ul class="field-list">
+          <li>Electrical Engineering</li>
+          <li>Mechanical Engineering</li>
+          <li>Automotive Engineering</li>
+          <li>Mechatronics</li>
+          <li>Renewable Energy Engineering</li>
+        </ul>
+      </li>
+      <li class="field-card">
+        <div class="field-head">
+          <span class="flip-ico" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5v6"/><path d="M9 8h6"/></svg></span>
+          <span class="field-title">3. Healthcare</span>
+        </div>
+        <ul class="field-list">
+          <li>Nursing</li>
+          <li>Physiotherapy</li>
+          <li>Medical Technology</li>
+          <li>Health Management</li>
+          <li>Biomedical Science</li>
+        </ul>
+      </li>
+      <li class="field-card">
+        <div class="field-head">
+          <span class="flip-ico" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+          <span class="field-title">4. Business &amp; Management</span>
+        </div>
+        <ul class="field-list">
+          <li>Business Administration</li>
+          <li>International Business</li>
+          <li>Finance</li>
+          <li>Accounting</li>
+          <li>Logistics and Supply Chain Management</li>
+        </ul>
+      </li>
+      <li class="field-card">
+        <div class="field-head">
+          <span class="flip-ico" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M13 11h6v10"/><path d="M9 11h1"/><path d="M9 15h1"/></svg></span>
+          <span class="field-title">5. Construction &amp; Architecture</span>
+        </div>
+        <ul class="field-list">
+          <li>Civil Engineering</li>
+          <li>Architecture</li>
+          <li>Construction Management</li>
+          <li>Environmental Engineering</li>
+        </ul>
+      </li>
+      <li class="field-card">
+        <div class="field-head">
+          <span class="flip-ico" aria-hidden="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5"/><path d="M12 12v9"/><path d="M12 12L4 7.5"/></svg></span>
+          <span class="field-title">6. Other promising fields</span>
+        </div>
+        <ul class="field-list">
+          <li>Industrial Engineering</li>
+          <li>Logistics</li>
+          <li>Environmental Science</li>
+          <li>Food Technology</li>
+          <li>Agriculture</li>
+        </ul>
+      </li>
+    </ul>
+    <p style="margin:0;display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn" href="#contact" style="background:var(--warm);border-color:var(--warm);color:#14202B">Check your eligibility</a>
+    </p>
+  </div>
 </div></section>
 
 <section class="band" data-page="home"><div class="wrap">
@@ -216,7 +356,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px}
   <p class="intro">Simple, with no surprises.</p>
   <ol class="how">
     <li><b>Free first call</b><br><span>Tell me your background and goals. I tell you honestly what is realistic.</span></li>
-    <li><b>Your plan</b><br><span>I find several courses that match your education, IELTS score and goals, with deadlines and the first supporting documents you need.</span></li>
+    <li><b>Your plan</b><br><span>We find several courses that match your education, IELTS score and goals, with deadlines and the first supporting documents you need.</span></li>
     <li><b>Apply</b><br><span>We write and review your CV, motivation letter and statement of purpose, submit on time and practise the interview.</span></li>
     <li><b>Approval and visa</b><br><span>First the approval from the institute or company, then your visa application and the blocked account amount.</span></li>
     <li><b>Arrival</b><br><span>Help with accommodation, odd jobs and Hiwi jobs when you arrive.</span></li>
@@ -236,13 +376,18 @@ footer{border-top:1px solid var(--line);padding:30px 0 40px}
   <p style="margin-top:24px"><a class="btn line" href="#services">Open full services view</a></p>
 </div></section>
 
+
+
 <section data-page="faq"><div class="wrap">
   <h2>Questions people ask</h2>
   <p class="intro">&nbsp;</p>
   <details><summary>Can you guarantee admission or a visa?</summary><p>No. Universities, employers and embassies decide, and no honest consultant can promise the result. I help you prepare the strongest and most accurate application possible.</p></details>
   <details><summary>Do you give legal advice?</summary><p>I give practical guidance based on experience and official sources. For complex legal cases, you should also ask a licensed immigration lawyer or the authority directly.</p></details>
   <details><summary>I am not sure which path is right for me. Can you help?</summary><p>Yes, that is the most common starting point. We compare Bachelor, Master, Ausbildung and work options against your grades, language level and goals.</p></details>
-  <details><summary>Which languages do you work in?</summary><p>English, Urdu, Hindi and German.</p></details>
+  <details><summary>How do I get a German student or job visa?</summary><p>First you secure your university admission letter or signed German job contract. Next, gather your passport, proof of funds (such as a blocked account/Sperrkonto or salary threshold), health insurance, and academic records, then book an appointment at the German embassy, consulate, or VFS centre in your country—we review every document with you before you submit.</p></details>
+  <details><summary>How do I apply through uni-assist?</summary><p>Create an account on the uni-assist portal, select your target universities and degree programmes, upload certified copies of your transcripts, degree certificates, and language scores, and pay the evaluation fee before the deadline. uni-assist checks whether your qualifications meet German university entrance standards (VPD or direct forwarding) and sends your file to the university.</p></details>
+  <details><summary>How much fee do I have to pay?</summary><p>Most public universities in Germany charge €0 tuition, with only a semester contribution of roughly €100–€450 (which usually includes a public transport ticket); Baden-Württemberg charges €1,500/semester for non-EU students, and private universities vary. Separate from university fees, expect uni-assist handling fees (€75 for the first application, €30 per additional one), visa fees (~€75), blocked account funding, and our transparent consultancy fee—which we outline clearly during your free first call.</p></details>
+  <details><summary>Which languages do you work in?</summary><p>English for now. Add your other languages here.</p></details>
 </div></section>
 
 <section data-page="contact" class="band"><div class="wrap contact">
@@ -317,6 +462,7 @@ function route(){
   first=false;
 }
 window.addEventListener("hashchange",route); route();
+
 </script>
 </body>
 </html>
